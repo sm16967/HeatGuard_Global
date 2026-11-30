@@ -1,10 +1,6 @@
 # HeatGuard_Global
 HeatGuard Global helps outdoor workers understand hot-weather conditions and stay safer. It combines live forecast data with your job details, a measured-heat (WBGT) logging page, shift tracking, safety alerts and one-tap emergency first aid. It runs in any browser, needs no account, and keeps your data on your own device.
 
-Know the heat before your shift starts.
-
-HeatGuard Global is a free web app that helps people who work outdoors understand hot weather and stay safer. It shows live weather, gives reminders that fit your job, lets you record real heat measurements (WBGT), tracks your shifts, and puts emergency first-aid steps one tap away.
-
 It is one single HTML file. No account, no server, no installation, no build tools.
 
 Safety notice: HeatGuard gives general heat-safety information only. It is not a medical device and not a certified workplace heat assessment. It never tells you that you are "safe". Always follow your workplace safety rules, watch for symptoms, and call your local emergency service if someone may have heat stroke.
